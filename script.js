@@ -6,7 +6,7 @@
 
 const CONFIG = {
   nombre: "Mi persona especial TREYCY ANDRES",
-  bienvenida: "Hay cosas bonitas que merecen ser descubiertas poco a poco. Preparé 24 pequeñas cartas para ti."
+  bienvenida: "Hay cosas bonitas que merecen ser descubiertas poco a poco. Preparé 24 pequeñas cartas para ti, una por cada día de diciembre hasta Navidad. ¡Disfrútalas!, Atte: de Yezer Santiago ❤️"
 };
 
 // Funcionamiento normal: null.
