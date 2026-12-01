@@ -10,7 +10,7 @@
 // ==========================================
 
 const CONFIG = {
-    nombre: "Mi persona especial",
+    nombre: "Mi persona especial TREYCY ANDRES",
 
     bienvenida:
         "Hay cosas bonitas que merecen ser descubiertas poco a poco. Preparé 24 pequeñas cartas para ti."
@@ -21,7 +21,6 @@ const CONFIG = {
 // ==========================================
 
 // Funcionamiento normal:
-//const FECHA_PRUEBA = "2026-12-05";
 const FECHA_PRUEBA = null;
 
 // Para probar el día 5 de diciembre:
@@ -35,124 +34,124 @@ const FECHA_PRUEBA = null;
 // ==========================================
 
 const SORPRESAS = {
-
-    1: {
-        frase: "Hoy comienza una pequeña aventura. Espero que cada día te regale una sonrisa. ❤️",
+  1: {
+        frase: "Hoy empieza una pequeña aventura. Quiero que cada día de diciembre te recuerde cuánto significas para mí.",
         foto: "images/dia-01.jpg"
     },
 
     2: {
-        frase: "Entre tantas casualidades, conocerte fue una de mis favoritas.",
+        frase: "Entre tantas personas en el mundo, la vida me llevó a ti. Todavía me sorprende que haya sido así.",
         foto: "images/dia-02.jpg"
     },
 
     3: {
-        frase: "Hay personas que hacen que los días normales se conviertan en especiales.",
+        frase: "Contigo aprendí que los días normales pueden sentirse extraordinarios, solo por compartirlos.",
         foto: "images/dia-03.jpg"
     },
 
     4: {
-        frase: "Si pudiera guardar momentos en una cajita, elegiría aquellos en los que sonríes.",
+        frase: "Si pudiera guardar momentos en una cajita, elegiría cada vez que sonríes sin pensarlo.",
         foto: "images/dia-04.jpg"
     },
 
     5: {
-        frase: "No necesito una fecha especial para recordarte lo importante que eres.",
+        frase: "No necesito una fecha especial para decirte que te admiro por cómo eres: fuerte, dulce y auténtica.",
         foto: "images/dia-05.jpg"
     },
 
     6: {
-        frase: "Tu sonrisa tiene esa bonita capacidad de mejorar cualquier día.",
+        frase: "Tu forma de ver la vida me enseña a ser mejor. Gracias por inspirarme sin proponértelo.",
         foto: "images/dia-06.jpg"
     },
 
     7: {
-        frase: "Ojalá nunca te falten motivos para sonreír y personas que te recuerden lo increíble que eres.",
+        frase: "Ojalá siempre tengas motivos para sonreír y personas que te recuerden lo increíble que eres.",
         foto: "images/dia-07.jpg"
     },
 
     8: {
-        frase: "Algunos recuerdos son pequeños tesoros que siempre vale la pena conservar.",
+        frase: "Hay recuerdos que no se olvidan. Cada conversación contigo se ha vuelto uno de mis favoritos.",
         foto: "images/dia-08.jpg"
     },
 
     9: {
-        frase: "Qué bonito es encontrar a alguien que hace especial hasta una conversación sencilla.",
+        frase: "Qué bonito es encontrar a alguien con quien hasta el silencio se siente cómodo.",
         foto: "images/dia-09.jpg"
     },
 
     10: {
-        frase: "Hoy quiero recordarte que mereces cosas tan bonitas como las que haces sentir.",
+        frase: "Mereces un amor tranquilo, sincero y constante. Eso es exactamente lo que quiero darte.",
         foto: "images/dia-10.jpg"
     },
 
     11: {
-        frase: "No todos los días son perfectos, pero siempre puede existir algo bonito en ellos.",
+        frase: "No todos los días serán perfectos, pero quiero estar a tu lado en los buenos y en los difíciles.",
         foto: "images/dia-11.jpg"
     },
 
     12: {
-        frase: "Si los momentos bonitos fueran estrellas, tendría un cielo entero de recuerdos contigo.",
+        frase: "Si los momentos bonitos fueran estrellas, nuestro cielo ya tendría miles de luces.",
         foto: "images/dia-12.jpg"
     },
 
     13: {
-        frase: "Hay detalles pequeños que dicen mucho. Este es uno de ellos.",
+        frase: "Los detalles pequeños dicen mucho. Te escucho, te pienso y te elijo cada día.",
         foto: "images/dia-13.jpg"
     },
 
     14: {
-        frase: "Nunca olvides lo especial que eres, incluso en esos días en los que no lo notes.",
+        frase: "Hay días en que dudas de ti misma. Recuerda que yo veo en ti algo muy valioso.",
         foto: "images/dia-14.jpg"
     },
 
     15: {
-        frase: "Me gusta pensar que todavía nos esperan muchos recuerdos bonitos por crear.",
+        frase: "Me gusta imaginar todo lo que todavía nos espera: viajes, risas y planes que aún no conocemos.",
         foto: "images/dia-15.jpg"
     },
 
     16: {
-        frase: "La felicidad también está en esos pequeños instantes que parecen no tener importancia.",
+        frase: "La felicidad está en los instantes sencillos: un café, una canción, una mirada compartida.",
         foto: "images/dia-16.jpg"
     },
 
     17: {
-        frase: "Que la vida te sorprenda con motivos para reír, soñar y seguir brillando.",
+        frase: "Que la vida te sorprenda con motivos para reír, soñar y seguir brillando como lo haces.",
         foto: "images/dia-17.jpg"
     },
 
     18: {
-        frase: "Hay personas que dejan huellas bonitas sin siquiera darse cuenta.",
+        frase: "Hay personas que dejan huellas bonitas sin darse cuenta. Tú eres una de ellas para mí.",
         foto: "images/dia-18.jpg"
     },
 
     19: {
-        frase: "Si hoy pudiera regalarte algo, sería un poquito de toda la felicidad que mereces.",
+        frase: "Si pudiera regalarte algo hoy, sería paz para tu corazón y todo el cariño que mereces.",
         foto: "images/dia-19.jpg"
     },
 
     20: {
-        frase: "Cada recuerdo bonito tiene algo que lo hace único. Gracias por formar parte de ellos.",
+        frase: "Cada recuerdo contigo tiene algo único. Gracias por ser parte de los míos.",
         foto: "images/dia-20.jpg"
     },
 
     21: {
-        frase: "Que nunca pierdas esa luz tan bonita que te hace ser tú.",
+        frase: "Nunca pierdas esa luz tan tuya. El mundo es un lugar mejor porque tú estás en él.",
         foto: "images/dia-21.jpg"
     },
 
     22: {
-        frase: "Ya falta poquito para Navidad, pero los mejores regalos no siempre vienen envueltos.",
+        frase: "Se acerca la Navidad, pero el mejor regalo que tengo es haberte encontrado.",
         foto: "images/dia-22.jpg"
     },
 
     23: {
-        frase: "Mañana será un día especial, pero hoy también quería recordarte cuánto vales.",
+        frase: "Mañana es un día muy especial, pero hoy quiero recordarte que eres valiosa todos los días.",
         foto: "images/dia-23.jpg"
     },
 
+
     24: {
-        frase: "Llegamos al último día. Mi deseo es que sonrías mucho, que seas feliz y que nunca te falten razones para creer en las cosas bonitas. Feliz Navidad. ❤️",
+        frase: "Llegamos al último día. Mi deseo es que sonrías mucho, que seas feliz y que nunca te falten razones para creer en las cosas bonitas. Feliz Navidad, con amor de YEZER SANTIAGO PARA TREYCY ANDRES aun guardo tu primera fotografía que me mandaste. ❤️",
         foto: "images/dia-24.jpg"
     }
 
@@ -401,12 +400,11 @@ async function reproducirMusica() {
         actualizarBotonMusica(false);
 
         mensajeFecha.textContent =
-            "No se pudo reproducir la canción. Comprueba que music/perfect.mp3 exista y vuelve a intentarlo.";
+            "No se pudo reproducir la canción. Comprueba que music/MORE.mp3 exista y vuelve a intentarlo.";
 
         console.error("Error al reproducir la música:", error);
 
     }
-
 }
 
 function pausarMusica() {
@@ -449,7 +447,7 @@ reproductor.addEventListener("error", () => {
     actualizarBotonMusica(false);
 
     console.error(
-        "No se pudo cargar music/perfect.mp3"
+        "No se pudo cargar music/MORE.mp3"
     );
 
 });
@@ -526,16 +524,14 @@ function abrirSobre(dia, sobre) {
 // ==========================================
 // 11. MOSTRAR LA CARTA
 // ==========================================
-
 function mostrarCarta(dia, sorpresa) {
 
     tituloCarta.textContent =
         `Carta del ${dia} de diciembre`;
 
-    mensajeCarta.textContent =
-        sorpresa.frase;
+    // Se escribe letra por letra
+    escribirTexto(mensajeCarta, sorpresa.frase, 35);
 
-    // Manejar fotografías que no existan.
     imagenCarta.onerror = function () {
 
         this.onerror = null;
@@ -554,12 +550,13 @@ function mostrarCarta(dia, sorpresa) {
 
     seccionCarta.hidden = false;
 
-    // Reiniciar la animación de entrada.
     tarjetaCarta.classList.remove("show");
 
     void tarjetaCarta.offsetWidth;
 
     tarjetaCarta.classList.add("show");
+
+    lanzarCorazones();
 
     setTimeout(() => {
 
@@ -604,6 +601,88 @@ function iniciarCalendario() {
 
         mensajeFecha.textContent =
             "Hay un error en la configuración de la fecha. Revisa FECHA_PRUEBA en script.js.";
+
+    }
+
+}
+// ==========================================
+// 14. EFECTOS VISUALES
+// ==========================================
+
+// Entrada escalonada de los sobres
+document.querySelectorAll(".envelope").forEach((sobre, i) => {
+    sobre.style.setProperty("--i", i);
+});
+
+// Disco de música girando mientras suena
+const contenedorMusica = document.querySelector(".music-player");
+
+reproductor.addEventListener("play", () => {
+    contenedorMusica.classList.add("sonando");
+});
+
+reproductor.addEventListener("pause", () => {
+    contenedorMusica.classList.remove("sonando");
+});
+
+reproductor.addEventListener("ended", () => {
+    contenedorMusica.classList.remove("sonando");
+});
+
+// Máquina de escribir
+let escritura = null;
+
+function escribirTexto(elemento, texto, velocidad) {
+
+    if (escritura) {
+        clearInterval(escritura);
+    }
+
+    elemento.textContent = "";
+    elemento.classList.add("typing");
+
+    let i = 0;
+
+    escritura = setInterval(() => {
+
+        i++;
+
+        elemento.textContent = texto.slice(0, i);
+
+        if (i >= texto.length) {
+
+            clearInterval(escritura);
+            escritura = null;
+            elemento.classList.remove("typing");
+
+        }
+
+    }, velocidad);
+
+}
+
+// Lluvia de corazones
+function lanzarCorazones(cantidad = 28) {
+
+    const simbolos = ["♥", "♡", "✦", "❤"];
+
+    for (let i = 0; i < cantidad; i++) {
+
+        const corazon = document.createElement("span");
+
+        corazon.className = "corazon-caido";
+
+        corazon.textContent =
+            simbolos[Math.floor(Math.random() * simbolos.length)];
+
+        corazon.style.left = Math.random() * 100 + "vw";
+        corazon.style.fontSize = 14 + Math.random() * 16 + "px";
+        corazon.style.animationDuration = 2.5 + Math.random() * 2 + "s";
+        corazon.style.animationDelay = Math.random() * 0.5 + "s";
+
+        document.body.appendChild(corazon);
+
+        setTimeout(() => corazon.remove(), 5000);
 
     }
 

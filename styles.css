@@ -615,14 +615,32 @@ body {
 }
 
 
-/* Contenedor de la fotografía */
+/* Marco adaptable de la fotografía */
 .letter-image-container {
     width: 100%;
+    min-height: 150px;
     height: auto;
-    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+    padding: 10px;
+    background: #fffdf8;
     border: 6px solid white;
-    border-radius: 10px;
-    background: #f3e7df;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(90, 42, 53, 0.15);
+}
+
+/* Fotografía completa y adaptable */
+.letter-image-container img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    border-radius: 5px;
+    margin: auto;
 }
 
 /* La imagen se adapta sin recortarse */
@@ -829,5 +847,430 @@ button:focus-visible {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
+    }
+}
+/* =====================================
+   MEJORAS VISUALES Y ANIMACIONES
+===================================== */
+
+/* Título con brillo dorado */
+.hero h1 span {
+    background: linear-gradient(90deg, #f3d19f, #fff6e6, #f3d19f);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: brillo 4s linear infinite;
+}
+
+@keyframes brillo {
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* Entrada escalonada de los sobres */
+.envelope {
+    animation: aparecerSobre 0.6s ease backwards;
+    animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+@keyframes aparecerSobre {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Brillo al pasar el cursor sobre sobres abiertos o disponibles */
+.envelope:not(:disabled):hover .envelope-body {
+    box-shadow: 0 10px 25px rgba(168, 70, 89, 0.35);
+}
+
+/* Disco de música girando */
+.music-player.sonando .music-icon {
+    animation: girar 4s linear infinite;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Cursor parpadeante y corazón mientras se escribe */
+.typing::after {
+    content: "♥";
+    display: inline-block;
+    margin-left: 4px;
+    color: var(--red);
+    animation: latido 1s ease-in-out infinite;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+/* Carta con sombra más suave al pasar el cursor */
+.letter-card {
+    transition: box-shadow 0.4s ease;
+}
+
+.letter-card:hover {
+    box-shadow: 0 20px 55px rgba(168, 70, 89, 0.22);
+}
+
+/* Zoom suave en la foto */
+.letter-image-container img {
+    transition: transform 0.5s ease;
+}
+
+.letter-image-container:hover img {
+    transform: scale(1.03);
+}
+
+/* Corazones que caen al abrir una carta */
+.corazon-caido {
+    position: fixed;
+    top: -40px;
+    z-index: 50;
+    color: #c46b7f;
+    pointer-events: none;
+    animation-name: caerCorazon;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes caerCorazon {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(540deg);
+        opacity: 0;
+    }
+}
+
+/* Respeta a quienes prefieren menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+    .hero h1 span,
+    .envelope,
+    .music-player.sonando .music-icon,
+    .typing::after {
+        animation: none !important;
+    }
+
+    .corazon-caido {
+        display: none;
+    }
+}
+/* =====================================
+   REDISEÑO v2: MÁS ELEGANTE Y LEGIBLE
+===================================== */
+
+:root {
+    --shadow-soft: 0 18px 40px rgba(66, 27, 42, 0.16);
+}
+
+body {
+    font-size: 17px;
+    background:
+        radial-gradient(circle at 15% 10%, rgba(216, 180, 119, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 90%, rgba(168, 70, 89, 0.08), transparent 45%),
+        var(--cream);
+}
+
+/* ---------- ENCABEZADO ---------- */
+
+.hero {
+    padding: 100px 20px 85px;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(243, 209, 159, 0.18), transparent 35%),
+        linear-gradient(135deg, #3f1a28 0%, #682b3a 55%, #8a3a50 100%);
+    border-bottom: none;
+    box-shadow: 0 6px 0 var(--gold);
+}
+
+.eyebrow {
+    font-size: 13px;
+    letter-spacing: 5px;
+    margin-bottom: 26px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 70px);
+    margin-bottom: 26px;
+}
+
+.hero h1 span {
+    display: block;
+    font-size: 0.78em;
+    margin-top: 8px;
+}
+
+.welcome-message {
+    max-width: 640px;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.heart-divider {
+    font-size: 26px;
+    margin: 30px 0;
+}
+
+.instruction {
+    font-size: 16px;
+}
+
+/* ---------- REPRODUCTOR ---------- */
+
+.music-player {
+    max-width: 380px;
+    padding: 14px 18px;
+    margin-top: 36px;
+    box-shadow: var(--shadow-soft);
+}
+
+.music-information strong {
+    font-size: 16px;
+}
+
+.music-information small {
+    font-size: 13px;
+}
+
+.music-button {
+    font-size: 13px;
+    padding: 12px 18px;
+}
+
+/* ---------- CALENDARIO ---------- */
+
+.container {
+    max-width: 1100px;
+}
+
+.calendar-section {
+    padding: 80px 0 60px;
+}
+
+.section-subtitle {
+    font-size: 12px;
+}
+
+.section-heading h2 {
+    font-size: clamp(32px, 4.5vw, 46px);
+}
+
+.section-heading p {
+    font-size: 16px;
+}
+
+.calendar-legend {
+    font-size: 14px;
+}
+
+.calendar-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 32px 26px;
+    padding: 18px 0;
+}
+
+.envelope {
+    height: 150px;
+}
+
+.envelope-body {
+    inset: 22px 0 0;
+    box-shadow: var(--shadow-soft);
+}
+
+.envelope:not(:disabled):hover {
+    transform: translateY(-8px) rotate(-1deg);
+}
+
+.envelope-number {
+    font-size: 36px;
+    top: 56px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.envelope-heart {
+    font-size: 26px;
+    top: 50px;
+}
+
+.envelope-caption {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    top: 104px;
+}
+
+/* ---------- MENSAJE DE FECHA ---------- */
+
+.date-message {
+    max-width: 720px;
+    padding: 18px 26px;
+    font-size: 15px;
+    border: 1px solid rgba(216, 180, 119, 0.6);
+    box-shadow: 0 8px 22px rgba(104, 43, 58, 0.08);
+}
+
+/* ---------- CARTA ---------- */
+
+.letter-section {
+    padding: 30px 0 90px;
+}
+
+.letter-card {
+    max-width: 740px;
+    padding: 60px 52px 56px;
+    border-radius: 24px;
+    border: 1px solid #e3c79f;
+    box-shadow: 0 25px 60px rgba(90, 42, 53, 0.18);
+}
+
+/* Marco dorado interior */
+.letter-card::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(216, 180, 119, 0.45);
+    border-radius: 16px;
+    pointer-events: none;
+}
+
+.letter-top {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.letter-heart {
+    font-size: 28px;
+}
+
+.letter-card h2 {
+    font-size: 42px;
+    margin: 24px 0 32px;
+}
+
+.letter-image-container {
+    padding: 14px;
+    border: 8px solid #fff;
+    box-shadow: 0 12px 30px rgba(90, 42, 53, 0.18);
+}
+
+.letter-image-container img {
+    max-height: 560px;
+}
+
+.letter-divider {
+    font-size: 32px;
+    margin: 28px 0 10px;
+}
+
+.letter-message {
+    font-size: 24px;
+    line-height: 2;
+    padding: 0 10px;
+}
+
+/* Comillas decorativas */
+.letter-message::before {
+    content: "“";
+    display: block;
+    font-size: 64px;
+    line-height: 0.6;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.letter-message::after {
+    content: "”";
+    display: block;
+    font-size: 64px;
+    line-height: 0.6;
+    color: var(--gold);
+    margin-top: 10px;
+}
+
+.letter-signature {
+    font-size: 16px;
+    margin-top: 36px;
+}
+
+.letter-signature span {
+    font-size: 24px;
+}
+
+.letter-decoration {
+    font-size: 46px;
+    left: 26px;
+    bottom: 18px;
+}
+
+/* ---------- PIE ---------- */
+
+.footer {
+    padding: 60px 20px;
+    border-top: 3px solid var(--gold);
+}
+
+.footer h3 {
+    font-size: 22px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* ---------- CELULARES ---------- */
+
+@media (max-width: 700px) {
+    body {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 70px 18px 60px;
+    }
+
+    .calendar-grid {
+        gap: 26px 14px;
+    }
+
+    .envelope {
+        height: 125px;
+    }
+
+    .envelope-number {
+        font-size: 28px;
+    }
+
+    .envelope-caption {
+        font-size: 9px;
+    }
+
+    .letter-card {
+        padding: 44px 24px 40px;
+    }
+
+    .letter-card h2 {
+        font-size: 32px;
+    }
+
+    .letter-message {
+        font-size: 20px;
     }
 }
