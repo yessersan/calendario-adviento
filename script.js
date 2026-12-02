@@ -15,29 +15,121 @@ const FECHA_PRUEBA = null;
 
 const SORPRESAS = {
   1: { frase: "Hoy empieza una pequeña aventura. Quiero que cada día de diciembre te recuerde cuánto significas para mí.", foto: "images/dia-01.jpg" },
-  2: { frase: "Entre tantas personas en el mundo, la vida me llevó a ti. Todavía me sorprende que haya sido así.", foto: "images/dia-02.jpg" },
-  3: { frase: "Contigo aprendí que los días normales pueden sentirse extraordinarios, solo por compartirlos.", foto: "images/dia-03.jpg" },
-  4: { frase: "Si pudiera guardar momentos en una cajita, elegiría cada vez que sonríes sin pensarlo.", foto: "images/dia-04.jpg" },
-  5: { frase: "No necesito una fecha especial para decirte que te admiro por cómo eres: fuerte, dulce y auténtica.", foto: "images/dia-05.jpg" },
-  6: { frase: "Tu forma de ver la vida me enseña a ser mejor. Gracias por inspirarme sin proponértelo.", foto: "images/dia-06.jpg" },
-  7: { frase: "Ojalá siempre tengas motivos para sonreír y personas que te recuerden lo increíble que eres.", foto: "images/dia-07.jpg" },
-  8: { frase: "Hay recuerdos que no se olvidan. Cada conversación contigo se ha vuelto uno de mis favoritos.", foto: "images/dia-08.jpg" },
-  9: { frase: "Qué bonito es encontrar a alguien con quien hasta el silencio se siente cómodo.", foto: "images/dia-09.jpg" },
-  10: { frase: "Mereces un amor tranquilo, sincero y constante. Eso es exactamente lo que quiero darte.", foto: "images/dia-10.jpg" },
-  11: { frase: "No todos los días serán perfectos, pero quiero estar a tu lado en los buenos y en los difíciles.", foto: "images/dia-11.jpg" },
-  12: { frase: "Si los momentos bonitos fueran estrellas, nuestro cielo ya tendría miles de luces.", foto: "images/dia-12.jpg" },
-  13: { frase: "Los detalles pequeños dicen mucho. Te escucho, te pienso y te elijo cada día.", foto: "images/dia-13.jpg" },
-  14: { frase: "Hay días en que dudas de ti misma. Recuerda que yo veo en ti algo muy valioso.", foto: "images/dia-14.jpg" },
-  15: { frase: "Me gusta imaginar todo lo que todavía nos espera: viajes, risas y planes que aún no conocemos.", foto: "images/dia-15.jpg" },
-  16: { frase: "La felicidad está en los instantes sencillos: un café, una canción, una mirada compartida.", foto: "images/dia-16.jpg" },
-  17: { frase: "Que la vida te sorprenda con motivos para reír, soñar y seguir brillando como lo haces.", foto: "images/dia-17.jpg" },
-  18: { frase: "Hay personas que dejan huellas bonitas sin darse cuenta. Tú eres una de ellas para mí.", foto: "images/dia-18.jpg" },
-  19: { frase: "Si pudiera regalarte algo hoy, sería paz para tu corazón y todo el cariño que mereces.", foto: "images/dia-19.jpg" },
-  20: { frase: "Cada recuerdo contigo tiene algo único. Gracias por ser parte de los míos.", foto: "images/dia-20.jpg" },
-  21: { frase: "Nunca pierdas esa luz tan tuya. El mundo es un lugar mejor porque tú estás en él.", foto: "images/dia-21.jpg" },
-  22: { frase: "Se acerca la Navidad, pero el mejor regalo que tengo es haberte encontrado.", foto: "images/dia-22.jpg" },
-  23: { frase: "Mañana es un día muy especial, pero hoy quiero recordarte que eres valiosa todos los días.", foto: "images/dia-23.jpg" },
-  24: { frase: "Llegamos al último día. Mi deseo es que sonrías mucho, que seas feliz y que nunca te falten razones para creer en las cosas bonitas. Feliz Navidad, con amor de YEZER SANTIAGO PARA TREYCY ANDRES aun guardo tu primera fotografía que me mandaste. ❤️", foto: "images/dia-24.jpg" }
+  
+  2: {
+    frase: "Entre tantas personas en este mundo, la vida decidió cruzar nuestros caminos. A veces me pregunto qué habría pasado si nunca te hubiera conocido, y entonces agradezco todavía más que nuestros caminos se hayan encontrado.",
+    foto: "images/dia-02.jpg"
+  },
+
+  3: {
+    frase: "Contigo aprendí que los días normales pueden convertirse en recuerdos extraordinarios. No siempre necesitamos hacer algo especial; a veces, simplemente compartir un momento contigo es suficiente para alegrarme el corazón.",
+    foto: "images/dia-03.jpg"
+  },
+
+  4: {
+    frase: "Si pudiera guardar los momentos más bonitos de mi vida en una cajita, elegiría cada una de tus sonrisas, tus ocurrencias, tus miradas y esos pequeños instantes en los que, sin darte cuenta, haces que todo se sienta mejor.",
+    foto: "images/dia-04.jpg"
+  },
+
+  5: {
+    frase: "Hoy quiero recordarte algo que quizá no te digo lo suficiente: te admiro muchísimo. Admiro tu forma de ser, tu fortaleza, tu dulzura y esa manera tan tuya de seguir adelante incluso cuando las cosas no son fáciles.",
+    foto: "images/dia-05.jpg"
+  },
+
+  6: {
+    frase: "Hay personas que llegan a nuestra vida y nos enseñan cosas sin siquiera intentarlo. Tú me has enseñado a valorar los pequeños detalles, a sonreír más y a encontrar belleza en momentos que antes parecían comunes.",
+    foto: "images/dia-06.jpg"
+  },
+
+  7: {
+    frase: "Deseo que nunca te falten motivos para sonreír, sueños por cumplir y personas que te abracen cuando lo necesites. Y si algún día sientes que el mundo pesa demasiado, espero poder recordarte lo maravillosa que eres.",
+    foto: "images/dia-07.jpg"
+  },
+
+  8: {
+    frase: "Hay conversaciones que terminan, pero se quedan dando vueltas en la mente con una sonrisa. Muchas de las nuestras se han convertido en mis recuerdos favoritos, porque tienen algo que ninguna otra conversación podría tener: tienen un poquito de ti.",
+    foto: "images/dia-08.jpg"
+  },
+
+  9: {
+    frase: "Qué bonito es encontrar a alguien con quien no necesitas fingir, explicar demasiado ni llenar todos los silencios. Contigo, hasta los momentos más tranquilos tienen algo especial, porque tu compañía hace que todo se sienta diferente.",
+    foto: "images/dia-09.jpg"
+  },
+
+  10: {
+    frase: "No quiero ofrecerte un amor perfecto de esos que solo existen en las películas. Quiero ofrecerte uno real: sincero, tranquilo, paciente y constante. Un cariño que se demuestre con hechos, con respeto y con pequeños detalles cada día.",
+    foto: "images/dia-10.jpg"
+  },
+
+  11: {
+    frase: "Sé que no todos los días serán fáciles y que a veces tendremos diferencias. Pero quiero aprender a escucharte, comprenderte y encontrar soluciones contigo. Porque querer a alguien también significa cuidar lo que se construye juntos.",
+    foto: "images/dia-11.jpg"
+  },
+
+  12: {
+    frase: "Si cada momento bonito contigo fuera una estrella, nuestro cielo tendría tantas luces que sería imposible contarlas. Y si alguna vez se apagara una, siempre podríamos crear otra con una nueva sonrisa, una nueva historia o un nuevo recuerdo.",
+    foto: "images/dia-12.jpg"
+  },
+
+  13: {
+    frase: "Tal vez no siempre encuentre las palabras más bonitas, pero quiero que mis acciones hablen por mí. Quiero escucharte cuando tengas mucho que contar, acompañarte cuando estés cansada y demostrarte que tus sentimientos también importan.",
+    foto: "images/dia-13.jpg"
+  },
+
+  14: {
+    frase: "Si algún día dudas de ti, recuerda que eres mucho más que tus errores, tus inseguridades o tus días difíciles. Yo veo en ti una persona valiosa, capaz, hermosa y llena de cualidades que merecen ser reconocidas.",
+    foto: "images/dia-14.jpg"
+  },
+
+  15: {
+    frase: "Me gusta imaginar todo lo que todavía nos espera: lugares que conocer, canciones que compartir, fotografías que guardar y sueños que quizá algún día podamos cumplir. No sé cómo será el futuro, pero me encanta imaginar momentos bonitos contigo.",
+    foto: "images/dia-15.jpg"
+  },
+
+  16: {
+    frase: "A veces la felicidad no necesita grandes regalos ni planes extraordinarios. Puede ser un café compartido, una canción que nos recuerde a nosotros, una conversación inesperada o simplemente verte sonreír después de un día complicado.",
+    foto: "images/dia-16.jpg"
+  },
+
+  17: {
+    frase: "Deseo que la vida te regale tantas cosas bonitas como las que tú mereces. Que nunca dejes de soñar, que tengas valentía para comenzar de nuevo y que siempre encuentres una razón para seguir brillando con esa luz tan tuya.",
+    foto: "images/dia-17.jpg"
+  },
+
+  18: {
+    frase: "Hay personas que pasan por nuestra vida y otras que dejan una huella que permanece. Tú has dejado una de esas huellas bonitas en mi corazón. Y aunque quizá no siempre te lo diga, hay muchas cosas que me recuerdan a ti.",
+    foto: "images/dia-18.jpg"
+  },
+
+  19: {
+    frase: "Si hoy pudiera regalarte algo que no se pueda envolver, te regalaría tranquilidad para tu corazón, confianza en ti misma y la certeza de que mereces recibir todo el cariño, la comprensión y la felicidad que tantas veces das a los demás.",
+    foto: "images/dia-19.jpg"
+  },
+
+  20: {
+    frase: "Cada fotografía guarda un instante, pero también guarda lo que sentimos cuando ese instante ocurrió. Por eso me gusta conservar nuestros recuerdos: porque algún día podremos mirarlos y sonreír al recordar todo lo bonito que vivimos.",
+    foto: "images/dia-20.jpg"
+  },
+
+  21: {
+    frase: "Nunca dejes que nadie apague esa luz tan especial que tienes. Sigue siendo tú, con tus sueños, tus ocurrencias, tus sonrisas y tu manera única de ver la vida. El mundo necesita personas auténticas como tú.",
+    foto: "images/dia-21.jpg"
+  },
+
+  22: {
+    frase: "La Navidad siempre ha sido una época de regalos, luces y deseos. Pero este año hay algo que considero un regalo muy bonito: haber coincidido contigo y tener la oportunidad de guardar recuerdos que siempre llevaré conmigo.",
+    foto: "images/dia-22.jpg"
+  },
+
+  23: {
+    frase: "Mañana será Navidad, pero hoy quiero recordarte que no necesitas esperar una fecha especial para saber cuánto vales. Eres importante en los días festivos, en los días comunes y también en esos días en los que no tienes ganas de sonreír.",
+    foto: "images/dia-23.jpg"
+  },
+
+  24: {
+    frase: "Llegamos al último día de este pequeño calendario, pero no al final de los recuerdos bonitos que todavía podemos crear. Mi deseo para ti es que nunca te falten salud, paz, amor y motivos para sonreír. Feliz Navidad, Tre ycy Andrés. Gracias por formar parte de una historia que siempre guardaré con cariño. Y hay algo que nunca he olvidado: todavía conservo aquella primera fotografía que me mandaste. Para muchos quizá sea solo una foto, pero para mí guarda el recuerdo de un momento que significó mucho. Con todo mi cariño, YEZER SANTIAGO PARA TREYCY ANDRES. ❤️",
+    foto: "images/dia-24.jpg"
+  }
 };
 
 const calendario = document.getElementById("calendar-grid");
